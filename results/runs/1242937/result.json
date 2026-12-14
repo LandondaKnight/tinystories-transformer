@@ -1,0 +1,8 @@
+{
+  "steps": 5000,
+  "tokens_seen": 40960000,
+  "parameters": 8391936,
+  "val_bits_per_byte": 0.5656526051068054,
+  "train_seconds": 93.8,
+  "hardware": "NVIDIA A100 80GB PCIe"
+}

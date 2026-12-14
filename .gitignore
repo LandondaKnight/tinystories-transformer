@@ -1,0 +1,32 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Local data, trained weights and new run output
+/data/*
+!/data/README.md
+/runs/
+/downloaded-results/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+slurm-*.out
+# Credentials and machine-specific files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.vscode/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+# Submission archives and recordings
+*.zip
+*.tar.gz
+*.mp4

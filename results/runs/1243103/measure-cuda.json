@@ -1,0 +1,12 @@
+{
+  "hardware": "NVIDIA A100 80GB PCIe",
+  "parameters": 18749280,
+  "val_bits_per_byte": 0.5448296912860368,
+  "train_tokens_per_second": 315657.1512332371,
+  "train_ms_per_step": 25.95220785588026,
+  "peak_memory_gb": 2.399211008,
+  "first_token_ms": 4.2252810671925545,
+  "generate_tokens_per_second": 252.85303871031647,
+  "prompt": "Once upon a time",
+  "new_tokens": 200
+}

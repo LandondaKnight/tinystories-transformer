@@ -1,0 +1,32 @@
+{
+  "args": {
+    "out": "runs/1177758",
+    "data": "data",
+    "smoke": false,
+    "seed": 1337,
+    "steps": 20000,
+    "batch_size": 32,
+    "lr": 0.001,
+    "warmup": 200,
+    "weight_decay": 0.1,
+    "eval_every": 1000,
+    "layers": 6,
+    "width": 256,
+    "heads": 4,
+    "context": 256,
+    "attention": "manual"
+  },
+  "model": {
+    "vocab_size": 8192,
+    "context": 256,
+    "layers": 6,
+    "width": 256,
+    "heads": 4,
+    "attention": "manual"
+  },
+  "parameters": 6884608,
+  "hardware": "NVIDIA A100 80GB PCIe",
+  "torch": "2.6.0+cu124",
+  "train_tokens": 536597179,
+  "val_tokens": 199477
+}
